@@ -2,6 +2,8 @@
 
 ## ⚠️ Aviso importante
 
+[![DGT Logo](assets/banner.png)](https://www.dgt.es)
+
 **Esta aplicación no está afiliada, asociada ni respaldada por la Dirección General de Tráfico (DGT).**  
 Es una herramienta **no oficial** creada de forma independiente con fines educativos y prácticos.  
 Toda la información se obtiene desde la página pública de la DGT mediante automatización de consultas.  
