@@ -25,14 +25,14 @@ Imagínate que tienes que entrar cada 5 minutos a la página de la DGT para ver 
 Para facilitar el envío automático de tu nota del examen por WhatsApp, el archivo PDF será subido temporalmente a un servidor seguro.
 
 Este archivo:
-	•	🔐 Se aloja en una ruta aleatoria de un solo uso
-	•	🧹 Se elimina automáticamente tras el primer acceso o envío
-	•	🚫 No es indexado, visible públicamente ni compartido con terceros
-	•	🗑️ No se guarda ninguna copia ni historial
+- 🔐 Se aloja en una ruta aleatoria de un solo uso
+-	🧹 Se elimina automáticamente tras el primer acceso o envío
+- 🚫 No es indexado, visible públicamente ni compartido con terceros
+- 🗑️ No se guarda ninguna copia ni historial
 
 Al continuar, declaras que:
-	•	Eres el titular legítimo de los datos introducidos
-	•	Aceptas este tratamiento temporal exclusivamente para este fin
+- Eres el titular legítimo de los datos introducidos
+- Aceptas este tratamiento temporal exclusivamente para este fin
 
 📌 Esta herramienta es totalmente independiente de la Dirección General de Tráfico (DGT) y se ofrece con fines personales, educativos y no comerciales.
 
